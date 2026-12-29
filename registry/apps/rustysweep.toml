@@ -1,0 +1,13 @@
+name = "RustySweep"
+repository = "https://github.com/pham-noah/rustysweep"
+description = "Disk cleaner for Windows that frees browser, app and shader caches, temp files, crash dumps and package caches, with Memory and Startup pages. No admin rights."
+category = "system"
+gui = true
+icon = "https://raw.githubusercontent.com/pham-noah/rustysweep/af6610917edadbebd87e675c6868d2d06671a1d8/assets/rustysweep-256.png"
+keywords = ["disk-cleaner", "junk-files", "temp-files", "recycle-bin", "ram", "startup"]
+binaries = ["rustysweep.exe"]
+
+[install.windows]
+type = "zip"
+asset_pattern = "rustysweep-*-x64.zip"
+arches = ["x86_64"]
