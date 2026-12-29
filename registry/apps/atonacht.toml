@@ -9,6 +9,6 @@ alternatives_to = [
 keywords = ["notes", "markdown", "whiteboard", "tasks", "local-first", "obsidian"]
 
 [install.windows]
-type = "exe"
-asset_pattern = "atonacht-*-windows-x64-setup.exe"
+type = "zip"
+asset_pattern = "atonacht-*-x64.zip"
 arches = ["x86_64"]
