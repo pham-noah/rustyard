@@ -1,0 +1,17 @@
+name = "RustyConverter"
+repository = "https://github.com/pham-noah/rustyconverter"
+description = "File converter for Windows: pictures, video, sound, text, tables, documents and archives to another format. Drop files on the window, pick a format and press once, or run it from the command line and watch a folder."
+category = "productivity"
+gui = true
+icon = "https://raw.githubusercontent.com/pham-noah/rustyconverter/c19141a3680810402bcf5eba409a4cdb1abcf5dc/assets/rustyconverter-256.png"
+keywords = ["file-converter", "image-converter", "video-converter", "audio-converter", "batch-convert", "formats"]
+binaries = ["rustyconverter.exe"]
+alternatives_to = [
+  { name = "irfanview", relation = "partial", notes = "Batch converts pictures and PDF pages to another picture format, with quality, largest side and EXIF options. It is not a picture viewer, editor or scanner, so keep IrfanView for those.", compared_on = "windows", checked = "2026-12-30" },
+  { name = "vlc", relation = "partial", notes = "Converts video to MP4, MP3, M4A, WAV, GIF or a still frame, and sound between MP3, M4A, FLAC and WAV, with bitrate, quality and size options. It does not play media, so keep VLC for playback.", compared_on = "windows", checked = "2026-12-30" },
+]
+
+[install.windows]
+type = "zip"
+asset_pattern = "rustyconverter-*-x64.zip"
+arches = ["x86_64"]
